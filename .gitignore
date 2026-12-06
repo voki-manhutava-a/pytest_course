@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.egg-info/
+
+# pytest cache
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+.cursor/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code project instructions (local only)
+CLAUDE.md
+
+# Coverage and test reports
+htmlcov/
+.coverage
+coverage.xml
+report.html
+junit*.xml
+
+# Book author's answers (chapters) must not be committed
+ch[0-9]*/
